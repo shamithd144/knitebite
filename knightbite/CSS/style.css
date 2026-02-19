@@ -1,0 +1,415 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav{
+    background-color: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: space-between;         /*it provides space btw the ele of nav tag*/
+    align-items: center;        /*all ele inside nav tags comes vertically centre*/
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+}
+.navlinks ul{
+    display: flex;
+    list-style: none;   /* to remove bullets */
+    gap: 2rem;      /*1rem=16px*/
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.header-home{
+    background: url(../assets/images/homepage/app-link-background.svg) no-repeat center/cover ;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    align-content: center;
+
+    h1{
+        font-size: 4.5rem;
+        margin-bottom: 3rem;
+        font-family: 'Courier New', Courier, monospace;
+    }
+}
+
+#play{
+    height: 5.3rem;
+}
+
+.store-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+/*home page features section code*/
+.features{
+    text-align: center;
+    min-height: 100vh;
+    align-content: center;
+    padding: 0 2rem;    /*first value for top bottom second value for left and right*/
+
+    h1{
+        font-size: 4rem;
+        margin-bottom: 4rem;
+    }
+
+    .inner-features{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 3rem;  
+    }
+}
+
+/*banner1*/
+.banner1{
+    background: url(../assets/images/homepage/banner-1.webp) no-repeat center/cover;  /*no repeat makes the image not to repeat*/  
+    height: 100vh;
+    color: white;
+    align-content: center;
+    text-align: center;
+
+    h1{
+        font-size: 4.5rem;
+        margin-bottom: 3rem;
+        font-family: 'Courier New', Courier, monospace;
+    }
+}
+
+/*banner2*/
+.banner2{
+    background: url(../assets/images/homepage/banner-2.webp) no-repeat center/cover;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    align-content: center;
+    padding: 0 2rem;
+
+    h1{
+        font-size: 4.5rem;
+        margin-bottom: 3rem;
+        margin-bottom: 2rem;
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    button{
+        background: transparent;
+        color: white;
+        border: 2px solid white;
+        padding: 1rem 2rem;
+        font-size: 1rem;
+        border-radius: 30%;
+    }
+}
+
+/*footer-home*/
+.footer-home{
+    height: 100vh;
+    align-content: center;
+    h1{
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 3rem;
+        padding: 2rem;
+    }
+    .footer-main{
+        display: grid;
+        grid-template-columns: 1fr 1fr 2fr;   /*to make grid to columns*/
+        gap: 2rem;
+        justify-content: center;
+        padding: 0 2rem;
+        line-height: 2.3rem;
+    }
+    a{
+        color: black;
+    }
+
+    .social-icons ul{
+        display: flex;
+        list-style: none;
+        gap: 2rem;
+    }
+
+    h3{
+        margin-bottom: 2rem;
+    }
+
+    .send-mail input{ 
+        padding: 1rem 2rem;
+        width: 100%;
+        border-radius: 30px;
+        border: 1px solid grey;
+    }
+
+    .send-mail img{
+        height: 3.2rem;
+        position: absolute;
+        right: 0px;
+    }
+    .send-mail{
+        width: 60%;
+        position: relative;
+        padding: 1rem;
+    }
+    .color-link{
+        color: red;
+    }
+    
+    .footer-logos{
+        text-align: center;
+        margin: 1rem 0;
+    }    
+
+    .footer-end{
+        text-align: center;
+        font-size: 13px;
+        color: white;
+        background: linear-gradient(to right, #C77BF4,#FF5672);
+        padding: 1rem;
+    }
+}
+
+
+/*home page responsive code for mobiles*/
+
+@media (min-width:1px) and (max-width:576px){
+    .logo img{
+        height: 3rem;
+    }
+    nav{
+        flex-direction: column;
+        gap: 2rem;
+
+        .navlinks a{
+            font-size: 1.2rem;
+        }
+    }
+    .inner-features{
+        flex-direction: column;
+    }
+
+    .features{
+        padding: 1rem 0;
+    }
+
+    .footer-home{
+        .footer-main{
+            grid-template-columns: 1fr;
+           
+            h3{
+                font-size: 2rem;
+            }
+            .send-mail{
+                width: 100%;
+            }
+
+        }
+    }
+}    
+
+
+
+
+
+/*about page*/
+
+.about-home{
+    background: url(../assets/aboutimg/banner.webp) no-repeat center/cover;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    align-content: center;
+    padding: 0 2rem;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+    h1{
+        width: 40%;
+        text-align: left;
+        padding: 2rem;
+        font-size: 3rem;
+    }
+}
+
+.main-page{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    line-height: 2rem;;
+
+    .locations{
+        list-style: none;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .follow-us ul{
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 2rem;
+
+        h2{
+            text-align: center;
+        }
+    }
+
+    p{
+        font-size: 1.2rem;
+    }
+}
+
+.footer-end{
+        text-align: center;
+        font-size: 13px;
+        color: white;
+        background: linear-gradient(to right, #C77BF4,#FF5672);
+        padding: 1rem;
+}
+
+
+
+
+
+/*menu page*/
+
+header{
+    background: url(../assets/menuimg/banner.webp) no-repeat center/cover;
+    height: 100vh;
+    text-align: center;
+    align-content: center;
+    padding: 0 2rem;
+    color: white;
+    
+
+    .contents{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        line-height: 2rem;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: 1rem 2rem;
+        margin: 1rem 2rem;
+
+        ul{
+            list-style: none;
+        }
+    }
+}
+
+
+
+
+
+/* franchise page css */
+.header-franchise{
+    text-align: center;
+    align-content: center;
+    min-height: 100vh;
+    background: url(../assets/franimg/video-bg.png) no-repeat center/cover;
+    h1{
+        font-size: 4rem;
+        margin-bottom: 1rem;
+    }
+    h3{
+        font-size: 1.5rem;
+        margin-bottom: 5rem;
+    }
+    button{
+        padding: 1rem 3rem;
+        background-color: hotpink;
+        color: white;
+        border-radius: 50px;
+        border: 1px solid transparent;
+    }
+}
+
+.main-franchise{
+    text-align: center;
+    font-size: 1rem;
+    h3{
+margin: 3rem 0rem;
+font-size: 2rem;
+    }
+    .mv{
+        margin: 0rem 20rem;
+        font-size: 1.5rem;
+    }
+    hr{
+        margin: 4rem 2rem;
+        border: 1px solid violet;
+    }
+
+    .key-benefits{
+        display: flex;
+        align-items: center;
+        img{
+            margin: 1rem 0rem;
+        }
+        p{
+            margin-top: 1rem;
+           
+        }
+        h6{
+            font-size: 1rem;
+        }
+    }
+
+    .apply-here{
+        display: flex;
+        justify-content: space-between;
+        img{
+            height:75vh;
+            width:125vh;
+        }
+        input{
+            display: block;
+            width:100%;
+            margin: 10px 0px;
+            padding: 1rem 1rem;
+            border: 1px solid transparent;
+            border-radius: 20px;
+        }
+        fieldset{
+        background-color: rgba(0, 0, 0, 0.1);;
+        border: 1px solid transparent;
+        margin-right: 4rem;
+        }
+        button{
+            padding: 1rem 2rem;
+            margin: 1rem 0rem;
+            background-color: hotpink;
+            border: 1px solid transparent;
+            border-radius: 30px;
+        }
+    }
+}
+
+.footer-franchise{
+    text-align: center;
+    .franchise-queries{
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        align-items: center;
+        margin: 3rem 0rem;
+    }
+    h3{
+        font-size: 1.5rem;
+    }
+    p{
+        margin-right: 5rem;
+    }
+}
